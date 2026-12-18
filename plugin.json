@@ -1,0 +1,17 @@
+{
+  "name": "tst-integration-testcontainers",
+  "displayName": "Real Database and Queue Integration Tests Using Testcontainers (Kiểm thử tích hợp Database và Queue thực với Testcontainers)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/tst-integration-testcontainers",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Real Database and Queue Integration Tests Using Testcontainers | Kiểm thử tích hợp Database và Queue thực với Testcontainers - Xây dựng integration test sát thực tế trên database",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply tst-integration-testcontainers (Kiểm thử tích hợp Database và Queue thực với Testcontainers) to my current task",
+    "Validate inputs and checklist for tst-integration-testcontainers"
+  ]
+}
